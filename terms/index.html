@@ -4,329 +4,302 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Terms of Use for ColorNotes: DIY Notepad, Memo.">
   <title>Terms of Use - ColorNotes: DIY Notepad, Memo</title>
+  <meta name="description" content="Terms of Use for ColorNotes: DIY Notepad, Memo.">
   <style>
+    :root {
+      --primary: #16a085;
+      --text: #263238;
+      --muted: #607d8b;
+      --background: #f5f8f7;
+      --surface: #ffffff;
+    }
     * { box-sizing: border-box; }
     body {
       margin: 0;
+      padding: 32px 16px;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #f5faf7;
-      color: #34443c;
-      line-height: 1.75;
+      color: var(--text);
+      background: var(--background);
+      line-height: 1.7;
     }
-    header {
-      background: linear-gradient(135deg, #087f68, #36b68b);
-      color: white;
-      text-align: center;
-      padding: 42px 20px;
-    }
-    header h1 { margin: 0 0 8px; font-size: 30px; }
-    nav { margin-top: 14px; }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 9px;
-    }
-    main {
-      max-width: 900px;
-      margin: 35px auto;
-      padding: 35px 28px;
-      background: white;
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px;
+      background: var(--surface);
       border-radius: 16px;
-      box-shadow: 0 5px 20px rgba(20,80,55,.05);
+      box-shadow: 0 4px 24px rgba(0,0,0,.05);
     }
-    h2 { color: #087f68; font-size: 20px; margin-top: 28px; }
-    p, li { color: #596a60; }
-    ul { padding-left: 23px; }
-    a { color: #087f68; }
+    h1 { color: var(--primary); margin-top: 0; }
+    h2 {
+      margin-top: 30px;
+      font-size: 20px;
+      color: #245b50;
+    }
+    p, li { color: #455a64; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { color: var(--muted); font-size: 14px; }
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
     footer {
-      text-align: center;
-      padding: 25px;
-      color: #68786f;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #e5ece9;
+      color: var(--muted);
       font-size: 14px;
     }
-    @media(max-width:600px) {
-      main { margin: 18px 12px; padding: 24px 18px; }
+    @media (max-width: 600px) {
+      body { padding: 16px 10px; }
+      .container { padding: 24px 18px; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Terms of Use</h1>
-    <p>ColorNotes: DIY Notepad, Memo</p>
+  <main class="container">
     <nav>
       <a href="index.html">Home</a>
       <a href="privacy-policy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Use</a>
     </nav>
-  </header>
 
-  <main>
-    <p><strong>Last Updated:</strong> December 2, 2026</p>
+    <h1>Terms of Use</h1>
+    <p class="meta">Last updated: December 2, 2026</p>
 
     <p>
       These Terms of Use ("Terms") govern your access to and use of
-      ColorNotes: DIY Notepad, Memo ("the App"). By downloading,
-      accessing, or using the App, you agree to these Terms.
-      If you do not agree, please discontinue using the App.
+      ColorNotes: DIY Notepad, Memo ("App"), provided by us ("we",
+      "our", or "us"). By downloading or using the App, you agree
+      to these Terms. If you do not agree, please do not use the App.
     </p>
 
-    <h2>1. About the App</h2>
+    <h2>1. Use of the App</h2>
     <p>
-      ColorNotes: DIY Notepad, Memo is a productivity and note-taking
-      application that allows users to create and manage notes, memos,
-      checklists, tasks, reminders, photos, voice recordings, and
-      other personal content.
+      ColorNotes is a note-taking and productivity application that
+      allows you to create and manage notes, checklists, tasks,
+      reminders, photos, voice notes, folders, and other personal
+      content.
     </p>
     <p>
-      The App may also provide features such as calendar organization,
-      iCloud backup and restore, customizable note backgrounds,
-      widgets, and premium subscription features. Available features
-      may vary depending on your device, app version, and subscription.
-    </p>
-
-    <h2>2. Eligibility and Account Requirements</h2>
-    <p>
-      You must be legally permitted to use the App under the laws
-      applicable to you. Certain features may require an Apple account,
-      iCloud access, or other device services.
-    </p>
-    <p>
-      You are responsible for maintaining the security of your device
-      and Apple account and for all activities performed through
-      your use of the App.
+      You agree to use the App only for lawful purposes and in
+      accordance with these Terms. You must not misuse the App,
+      interfere with its operation, or attempt to access it through
+      unauthorized means.
     </p>
 
-    <h2>3. Acceptable Use</h2>
-    <p>You agree not to:</p>
-    <ul>
-      <li>Use the App for unlawful purposes.</li>
-      <li>Store or distribute content that infringes the rights of others.</li>
-      <li>Attempt to interfere with, damage, or disrupt the App or its services.</li>
-      <li>Reverse engineer, decompile, or attempt to extract the source code of the App, except where permitted by law.</li>
-      <li>Use the App to distribute malicious or harmful content.</li>
-      <li>Attempt to gain unauthorized access to systems or data.</li>
-    </ul>
-
-    <h2>4. Your Content and Responsibilities</h2>
+    <h2>2. Your Content</h2>
     <p>
-      You retain responsibility for the notes, text, photos, voice
-      recordings, checklists, and other content you create or add
-      to the App.
+      You retain ownership of the notes, text, images, voice
+      recordings, and other content that you create or store using
+      the App ("Your Content").
     </p>
     <p>
-      You are responsible for ensuring that you have the necessary
-      rights and permissions to use such content. You should also
-      maintain independent backups of important information.
+      You are responsible for Your Content, including ensuring that
+      you have the necessary rights to any material you add to the
+      App. You must not use the App to store or distribute unlawful,
+      harmful, or infringing content.
     </p>
 
-    <h2>5. iCloud Backup and Restore</h2>
+    <h2>3. Data Storage and iCloud</h2>
     <p>
-      The App may use Apple's iCloud services to back up and restore
-      supported app data.
+      The App may use Apple's iCloud services to support data backup,
+      restoration, or synchronization, depending on the features
+      enabled on your device.
     </p>
     <p>
-      iCloud functionality depends on your Apple account, iCloud
-      settings, available storage, network connection, device
-      compatibility, and Apple's service availability.
-    </p>
-    <p>
-      We do not guarantee that backup or restoration will always
-      be available, complete, uninterrupted, or successful.
-      You are responsible for ensuring that important content
-      is backed up appropriately.
-    </p>
-    <p>
-      Your use of iCloud is also subject to Apple's applicable
-      terms and policies.
+      Your use of iCloud is also subject to Apple's terms and
+      conditions. We do not control Apple's services or guarantee
+      their availability. You are responsible for maintaining
+      appropriate backups of important information.
     </p>
 
-    <h2>6. Note Privacy and Security</h2>
+    <h2>4. Subscriptions and Premium Features</h2>
     <p>
-      The App may offer features that allow you to lock or protect
-      personal notes. These features are intended to provide
-      additional privacy but do not guarantee absolute security
-      or protection against all unauthorized access.
-    </p>
-    <p>
-      You are responsible for securing your device, Apple account,
-      and any credentials associated with your use of the App.
-    </p>
-
-    <h2>7. Reminders, Calendar and Notifications</h2>
-    <p>
-      Reminder and notification features depend on device permissions,
-      notification settings, operating system behavior, and technical
-      conditions. We do not guarantee that every notification or
-      reminder will be delivered at a particular time.
-    </p>
-    <p>
-      You remain responsible for tracking important appointments,
-      deadlines, and other time-sensitive obligations.
-    </p>
-
-    <h2>8. Subscriptions and In-App Purchases</h2>
-    <p>
-      The App may offer optional auto-renewable subscriptions or
-      other in-app purchase options that provide access to premium
-      features or additional functionality.
+      The App may offer auto-renewable subscriptions that provide
+      access to premium features or content. Subscription details,
+      available plans, prices, and durations are displayed in the
+      App before purchase.
     </p>
     <ul>
-      <li>
-        <strong>Payment:</strong> Payment is charged to your Apple
-        account when you confirm the purchase.
-      </li>
-      <li>
-        <strong>Auto-Renewal:</strong> Subscriptions may automatically
-        renew unless canceled at least 24 hours before the end of
-        the current subscription period, where applicable.
-      </li>
-      <li>
-        <strong>Renewal Charges:</strong> Your Apple account may be
-        charged for renewal within 24 hours before the end of the
-        current subscription period.
-      </li>
-      <li>
-        <strong>Managing Subscriptions:</strong> You can manage or
-        cancel subscriptions through your Apple account subscription
-        settings.
-      </li>
-      <li>
-        <strong>Free Trials:</strong> If a free trial is offered,
-        any unused portion may be forfeited when you purchase a
-        subscription, where applicable under Apple's terms.
-      </li>
-      <li>
-        <strong>Price Changes:</strong> Subscription prices and
-        available plans may change. Any applicable price changes
-        are handled in accordance with Apple's requirements.
-      </li>
+      <li>Payment is charged to your Apple Account at confirmation of purchase.</li>
+      <li>Subscriptions automatically renew unless canceled at least 24 hours before the end of the current subscription period.</li>
+      <li>Your account may be charged for renewal within 24 hours before the end of the current period.</li>
+      <li>You can manage or cancel your subscription in your Apple Account settings after purchase.</li>
+      <li>Any unused portion of a free trial may be forfeited when you purchase a subscription, where applicable.</li>
+      <li>Deleting the App does not automatically cancel your subscription.</li>
     </ul>
     <p>
-      Subscription terms, pricing, billing periods, and included
-      features are displayed in the App or App Store purchase
-      interface before you confirm a purchase.
-    </p>
-    <p>
-      Subscription payments, billing, cancellations, and refund
-      requests are handled by Apple and are subject to Apple's
-      App Store terms and policies. We do not directly process
-      subscription payments.
-    </p>
-    <p>
-      Deleting the App does not automatically cancel an active
-      subscription. You must cancel it through your Apple account
-      if you no longer wish to be charged.
+      Subscription prices and available plans may vary by country or
+      region. The applicable price and subscription period will be
+      shown on the purchase screen before you confirm payment.
     </p>
 
-    <h2>9. Premium Features</h2>
+    <h2>5. Free Trials</h2>
     <p>
-      Certain features may only be available to active subscribers.
-      Access to these features may depend on successful purchase
-      verification and the status of your subscription.
+      If a free trial is offered, the trial duration and applicable
+      terms will be displayed before you subscribe. When the trial
+      ends, your subscription may automatically convert to a paid
+      subscription unless canceled before the trial period expires.
     </p>
     <p>
-      If a subscription expires, is canceled, or cannot be verified,
-      access to premium features may be restricted. Your existing
-      content may remain subject to the App's available data storage
-      and access functionality.
-    </p>
-
-    <h2>10. Analytics and Crash Reporting</h2>
-    <p>
-      The App uses Firebase Analytics and Firebase Crashlytics
-      to understand app usage, diagnose technical problems,
-      and improve app stability.
-    </p>
-    <p>
-      These services may process technical and usage information
-      in accordance with our
-      <a href="privacy-policy.html">Privacy Policy</a>
-      and the applicable Google Firebase policies.
+      Any applicable renewal charge will be presented by Apple during
+      the purchase process.
     </p>
 
-    <h2>11. Intellectual Property</h2>
+    <h2>6. Managing and Restoring Purchases</h2>
     <p>
-      The App, including its software, design, interface, graphics,
-      and associated materials, is protected by applicable intellectual
-      property laws. You may not copy, modify, distribute, or create
-      derivative works from the App except as permitted by law or
-      with our prior written consent.
+      You can manage or cancel subscriptions through your Apple
+      Account settings. If the App provides a Restore Purchases
+      feature, you may use it to restore eligible purchases
+      associated with your Apple Account.
+    </p>
+    <p>
+      We do not process subscription payments directly and cannot
+      independently modify Apple's billing or refund decisions.
+      For billing and refund requests, please contact Apple.
     </p>
 
-    <h2>12. Third-Party Services</h2>
+    <h2>7. Reminders and Notifications</h2>
     <p>
-      The App may use third-party services, including Apple's iCloud
-      and App Store services and Google's Firebase services.
-      These services are operated independently and may be subject
-      to separate terms and privacy policies.
-    </p>
-    <p>
-      We are not responsible for interruptions, changes, or failures
-      of third-party services outside our reasonable control.
+      The App may provide reminders and notifications based on
+      settings you configure. You are responsible for enabling
+      notifications and ensuring that your device settings allow
+      them. We do not guarantee that every reminder or notification
+      will be delivered at a particular time.
     </p>
 
-    <h2>13. Disclaimer of Warranties</h2>
+    <h2>8. Third-Party Services</h2>
     <p>
-      The App is provided on an "as is" and "as available" basis,
-      to the extent permitted by law. We do not guarantee that
-      the App will be uninterrupted, error-free, compatible with
-      every device, or free from data loss or technical issues.
+      The App may rely on third-party services, including Apple
+      iCloud, Firebase Analytics, and Firebase Crashlytics.
+      Your use of third-party services may be subject to their
+      respective terms and privacy policies.
+    </p>
+    <p>
+      We are not responsible for the availability, functionality,
+      or policies of services operated by third parties.
     </p>
 
-    <h2>14. Limitation of Liability</h2>
+    <h2>9. Intellectual Property</h2>
     <p>
-      To the maximum extent permitted by applicable law, we will
-      not be liable for indirect, incidental, special, consequential,
-      or punitive damages, or for loss of data, content, profits,
-      or business opportunities arising from your use of or inability
-      to use the App.
+      The App, including its design, interface, software, graphics,
+      logos, and other materials (excluding Your Content), is owned
+      by or licensed to us and is protected by applicable
+      intellectual property laws.
     </p>
     <p>
-      Nothing in these Terms excludes or limits liability that
-      cannot be excluded or limited under applicable law.
-    </p>
-
-    <h2>15. Updates and Changes</h2>
-    <p>
-      We may update, modify, suspend, or discontinue certain features
-      of the App from time to time. We may also update these Terms
-      when necessary. Updated Terms will be posted on this page
-      with a revised date.
+      You may not copy, modify, distribute, reverse engineer, or
+      create derivative works of the App except where permitted
+      by applicable law or with our prior written permission.
     </p>
 
-    <h2>16. Termination</h2>
+    <h2>10. App Availability and Updates</h2>
     <p>
-      You may stop using the App at any time by uninstalling it.
-      We may restrict or discontinue access to the App where
-      reasonably necessary to protect the App, users, or comply
-      with legal obligations.
+      We may update, modify, suspend, or discontinue any part of the
+      App at any time. We do not guarantee that the App will always
+      be available, uninterrupted, or free from errors.
     </p>
 
-    <h2>17. Governing Law</h2>
+    <h2>11. Disclaimer of Warranties</h2>
     <p>
-      These Terms are subject to applicable laws and regulations.
-      Any disputes will be handled by the competent authorities
-      or courts as required by applicable law.
+      The App is provided on an "AS IS" and "AS AVAILABLE" basis,
+      to the maximum extent permitted by applicable law. We make no
+      warranties, express or implied, regarding the App's
+      availability, reliability, accuracy, or fitness for a
+      particular purpose.
+    </p>
+    <p>
+      Nothing in these Terms excludes warranties or rights that
+      cannot legally be excluded under applicable law.
     </p>
 
-    <h2>18. Contact Us</h2>
+    <h2>12. Limitation of Liability</h2>
+    <p>
+      To the maximum extent permitted by applicable law, we will not
+      be liable for indirect, incidental, special, consequential,
+      or punitive damages, or for loss of data, profits, or business
+      opportunities arising from your use of or inability to use
+      the App.
+    </p>
+    <p>
+      Nothing in these Terms limits liability that cannot legally
+      be limited under applicable law.
+    </p>
+
+    <h2>13. Termination</h2>
+    <p>
+      We may suspend or terminate access to the App if you materially
+      violate these Terms or misuse the App. You may stop using the
+      App at any time by uninstalling it.
+    </p>
+    <p>
+      Uninstalling the App does not cancel any active subscription.
+      You must cancel subscriptions separately through your Apple
+      Account settings.
+    </p>
+
+    <h2>14. Changes to These Terms</h2>
+    <p>
+      We may update these Terms from time to time. Any changes will
+      be posted on this page with an updated revision date.
+      Your continued use of the App after changes become effective
+      means you accept the updated Terms, to the extent permitted
+      by applicable law.
+    </p>
+
+    <h2>15. Governing Law</h2>
+    <p>
+      These Terms are governed by applicable laws, without regard
+      to conflict-of-law principles, except where mandatory
+      consumer protection laws provide otherwise.
+    </p>
+
+    <h2>16. Contact Us</h2>
     <p>
       If you have questions about these Terms, please contact us:
     </p>
     <p>
-      <strong>Email:</strong>
-      <a href="mailto:annachu22.work@gmail.com">annachu22.work@gmail.com</a>
+      Email: <a href="mailto:annachu22.work@gmail.com">annachu22.work@gmail.com</a>
     </p>
-  </main>
 
-  <footer>
-    <p>&copy; 2026 ColorNotes: DIY Notepad, Memo. All rights reserved.</p>
+    <h2>17. Apple Standard End User License Agreement (EULA)</h2>
     <p>
-      <a href="index.html">Home</a> |
-      <a href="privacy-policy.html">Privacy Policy</a>
+      The App is licensed, not sold, to you. Your use of the App is
+      subject to the Apple Standard Licensed Application End User
+      License Agreement ("Standard EULA"), unless a separate
+      Custom EULA is provided by us.
     </p>
-  </footer>
+    <p>
+      The Apple Standard EULA applies to your use of the App,
+      including content, materials, services, and purchases
+      available within the App.
+    </p>
+    <p>
+      You can review Apple's Standard EULA here:
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+         target="_blank" rel="noopener noreferrer">
+        Apple Standard End User License Agreement
+      </a>.
+    </p>
+    <p>
+      The Standard EULA forms part of the terms governing your
+      licensed use of the App. Where applicable, its provisions
+      govern the license granted to you for the App.
+    </p>
+
+    <footer>
+      <p>
+        © 2026 ColorNotes: DIY Notepad, Memo. All rights reserved.
+      </p>
+      <p>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </p>
+    </footer>
+  </main>
 </body>
 </html>
